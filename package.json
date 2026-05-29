@@ -1,0 +1,16 @@
+{
+  "name": "claude-auth",
+  "version": "0.1.0",
+  "description": "Interactive Claude Code OAuth token profile switcher.",
+  "type": "commonjs",
+  "bin": {
+    "claude-auth": "bin/claude-auth.js"
+  },
+  "scripts": {
+    "check": "node --check bin/claude-auth.js"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
